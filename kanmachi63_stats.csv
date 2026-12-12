@@ -1,36 +1,36 @@
 ﻿name,instruments,count
-馬場孝喜,ag / gt / pf,380
-竹内直,as / as.ts / pf / reed / ts / ts.as / ts.etc / ts.fl / ts.fl.bcl / ts.ts,280
-橋爪亮督,ctrinics.ts / etc / ts / ts.ryricon,264
-西嶋徹,b / vln / wb / wb.vln,239
-かみむら泰一,as / pf / sax / ss.ts / ts / ts.ss,237
-小牧良平,b / wb,229
-西山瞳,pf,212
+馬場孝喜,ag / gt / pf,383
+竹内直,as / as.ts / pf / reed / ts / ts.as / ts.etc / ts.fl / ts.fl.bcl / ts.ts,282
+橋爪亮督,ctrinics.ts / etc / sax / ts / ts.ryricon,265
+西嶋徹,b / vln / wb / wb.vln,242
+かみむら泰一,as / pf / sax / ss.ts / ts / ts.ss,239
+小牧良平,b / wb,230
+西山瞳,pf,213
 鈴木央紹,ts,210
 佐藤“ハチ”恭彦,b,177
 大村亘,ds / tabla / tabla.ds,174
+清水翠,pf / vo,165
 池長一美,ds / gt,164
-清水翠,pf / vo,164
+福冨博,gt,164
+青木タイセイ,eb / etc / tb / tb.eb / tb.etc / ts,164
 今泉総之輔,ds,163
-福冨博,gt,163
-青木タイセイ,eb / etc / tb / tb.eb / tb.etc / ts,162
-東海林由孝,gt,160
-栗田妙子,gt / pf / pf.pianica,160
-山口真文,ts / ts.ss,150
+東海林由孝,gt,161
+栗田妙子,gt / pf / pf.pianica,161
+山口真文,ts / ts.ss,151
 吉岡大輔,ds,142
-市野元彦,gt,137
-落合康介,b / ds / wb,135
-リン・ヘイテツ,pf,134
+市野元彦,gt,138
+落合康介,b / ds / wb,137
+リン・ヘイテツ,pf,135
 田中信正,pf / ts,130
 中牟礼貞則,b / gt,129
-小太刀のばら,pf / ts,126
+小太刀のばら,pf / ts,127
 原大力,ds,124
 吉野弘志,b,119
+カイドーユタカ,b,118
 佐藤浩一,pf,117
-カイドーユタカ,b,116
 座小田諒一,b / wb,110
-則武諒,ds,107
-安東昇,b / wb,106
+則武諒,ds,108
+安東昇,b / wb,107
 江藤良人,ds,94
 滝野聡,gt,86
 古木佳祐,b,80
@@ -39,7 +39,7 @@
 清野拓巳,gt,73
 俵山昌之,b,67
 服部正嗣,ds,65
-蜂谷真紀,pf.vo / vo / vo.pf,64
+蜂谷真紀,pf.vo / vo / vo.pf,65
 須川崇志,b,58
 千葉広樹,b,57
 露木達也,ag / gt,57
@@ -48,13 +48,13 @@
 Chaka,Vo / vo,50
 山本昌広,as,48
 高樹レイ,vo,48
-布施音人,pf,45
+布施音人,pf,47
+甲斐正樹,b / wb,44
 池戸祐太,gt,43
-甲斐正樹,b / wb,43
 坂崎拓也,b,42
 石渡明廣,gt,41
+白石美徳,ds,40
 浅川太平,pf,39
-白石美徳,ds,39
 塩谷博之,as / pf / ss,38
 纐纈雅代,as,35
 鈴木勲,b,34
@@ -63,13 +63,13 @@ Chaka,Vo / vo,50
 岡田佳太,ds,32
 米田正義,pf,31
 西村和彦,pf,31
+閑喜弦介,ag / gt,31
 吉田豊,b,29
 宮上啓仁,b,29
 清水麻八子,vo,29
 Josen,gt,28
+山崎隼,ds,28
 菅原高志,ds,28
-山崎隼,ds,27
-閑喜弦介,ag / gt,27
 小畑和彦,ag / gt,25
 道下和彦,gt,25
 酒井俊,vo,25
@@ -79,11 +79,13 @@ Josen,gt,28
 井上淑彦,ts,21
 東保光,b,20
 吉本章紘,as / ts,18
+定仙哲也,gt,18
+石川広行,tp,18
+酒井麻生代,fl / fl.efect,18
 奧村美里,pf,17
-定仙哲也,gt,17
-酒井麻生代,fl / fl.efect,17
 類家心平,tp,17
 Satsuki,vo,16
+ませひろこ,as.ss / ss,16
 塙正貴,as,16
 外山明,ds,16
 山中一毅,as,16
@@ -91,18 +93,16 @@ Satsuki,vo,16
 工藤精,b,16
 津嘉山梢,pf,16
 清水昭好,b,16
-石川広行,tp,16
-ませひろこ,as.ss / ss,15
 清水絵理子,pf,15
 牧知恵子,pf,15
 金森基,b,15
+望月慎一郎,pf / pf.shnty / pf.shy / pf.synth,14
 宮野弘紀,ag / gt,13
-望月慎一郎,pf / pf.shnty / pf.shy / pf.synth,13
+斉藤良,ds,13
+田中光栄,Harmo / hamo / har / harm / harmo,13
 北川秀生,b,12
 増田涼一郎,gt,12
 安藤信二,ds,12
-斉藤良,ds,12
-田中光栄,Harmo / hamo / har / harm / harmo,12
 石井彰,pf,12
 納浩一,b,12
 関谷友加里,pf,12
@@ -123,6 +123,7 @@ Satsuki,vo,16
 鈴木克人,b,10
 Todd Nicholson,b,9
 岡田佳大,ds,9
+杉山寛,ds,9
 高内春彦,ag / gt,9
 つの犬,ds,8
 力武誠,ds,8
@@ -130,7 +131,6 @@ Todd Nicholson,b,9
 山田穣,as,8
 市川秀男,pf,8
 平岡遊一郎,gt,8
-杉山寛,ds,8
 海野俊輔,ds,8
 菅野浩,as,8
 藤井信雄,ds,8
@@ -181,6 +181,7 @@ Todd Nicholson,b,9
 永塚博之,b,4
 津上研太,as,4
 浅利史花,gt,4
+鈴木瑤子,pf,4
 長谷川ガク,ds,4
 ジョー・ローゼンバーグ,as / ss,3
 スエナガタカフミ,pf,3
@@ -190,6 +191,7 @@ Todd Nicholson,b,9
 加藤一平,gt,3
 加藤秀,eb,3
 古谷淳,pf,3
+塚田陽太,ds,3
 大村守弘,b,3
 太田朱美,fl,3
 安田幸司,b,3
@@ -205,7 +207,6 @@ Todd Nicholson,b,9
 津村和彦,gt,3
 秋元修,ds,3
 野内遼介,gt,3
-鈴木瑤子,pf,3
 阿部真武,eb,3
 高橋賢一,pf,3
 スティーブ・バリー,pf,2
@@ -221,7 +222,6 @@ Todd Nicholson,b,9
 公手徹太郎,ds,2
 吉木稔,b,2
 坪井洋,ds,2
-塚田陽太,ds,2
 大井澄東,ds,2
 宮上哲仁,b,2
 小美濃悠太,b,2
@@ -238,7 +238,6 @@ Todd Nicholson,b,9
 瀬尾高志,b,2
 田村和大,pf,2
 矢藤亜沙巳,pf,2
-石川宏行,tp,2
 禿耕平,gt,2
 若井俊也,b,2
 遠藤定,b,2
@@ -280,6 +279,7 @@ t田中光栄,harmo,1
 増田諒一,gt,1
 壺阪健登,pf,1
 外山安樹子,gt,1
+大塚恵,b,1
 大西由希子,as,1
 大谷訓史,b,1
 大隅寿男,ds,1
@@ -326,10 +326,11 @@ t田中光栄,harmo,1
 海堀弘太,pf,1
 瀬戸信行,cl,1
 瀬田創太,pf,1
-生島佳明,gt,1
+"生島佳明""グリーンボトラーズ”",gt,1
 田中正信,pf,1
 甲斐正貴,b,1
 矢野義直,gt,1
+石川宏行,tp,1
 石川隆一,b,1
 石渡雅裕,pf,1
 石田幹雄,pf,1
@@ -345,6 +346,7 @@ t田中光栄,harmo,1
 芳垣安洋,ds,1
 荒武裕一郎,pf,1
 菅野義孝,gt,1
+藤原信雄,ds,1
 袴塚淳,pf,1
 西尾健一,tp,1
 谷口英治,cl,1
