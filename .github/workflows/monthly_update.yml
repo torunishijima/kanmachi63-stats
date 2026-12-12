@@ -2,7 +2,8 @@ name: Monthly Stats Update
 
 on:
   schedule:
-    - cron: '0 3 12 * *'  # 毎月12日 午前3時（UTC）= 日本時間 正午
+    # 毎月12日 午前3時（UTC）= 日本時間 正午。13・14日は失敗したときのやり直し
+    - cron: '0 3 12,13,14 * *'
   workflow_dispatch:       # 手動実行も可能
 
 jobs:
@@ -17,32 +18,50 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: Check whether this month is already updated
+        id: check
+        run: |
+          # 定期実行で、今月12日以降の集計がすでにあれば何もしない（手動実行は常に動かす）
+          last=$(grep -m1 -oP '集計日時: \K[0-9]{4}-[0-9]{2}-[0-9]{2}' kanmachi63_stats.html || true)
+          if [[ "$GITHUB_EVENT_NAME" == "schedule" && ! "$last" < "$(date -u +%Y-%m)-12" ]]; then
+            echo "今月分は更新済み（$last）のためスキップします"
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Setup Python
+        if: steps.check.outputs.skip != 'true'
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
 
       - name: Run tests
+        if: steps.check.outputs.skip != 'true'
         run: |
           python -m pip install pytest --quiet
           python -m pytest tests/ -v
 
       - name: Run scraper
+        if: steps.check.outputs.skip != 'true'
         run: python scrape_kanmachi.py
 
       - name: Verify HTML generation
+        if: steps.check.outputs.skip != 'true'
         run: python verify_html.py
 
       - name: Run yearly trend
+        if: steps.check.outputs.skip != 'true'
         run: python yearly_trend.py
 
       - name: Run coplayer report
+        if: steps.check.outputs.skip != 'true'
         run: python coplayer_report.py
 
       - name: Run history report
+        if: steps.check.outputs.skip != 'true'
         run: python history_report.py
 
       - name: Commit and push if changed
+        if: steps.check.outputs.skip != 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
