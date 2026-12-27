@@ -69,6 +69,11 @@ def test_normalize_name_merges_renamed_performer():
         assert normalize_name(name) == '岡田佳太'
 
 
+def test_normalize_name_unifies_sasaki_masaharu():
+    for name in ('佐々木正弘', '佐々木マン正弘', '佐々木MAN正弘', '佐々木マン正治', '佐々木正治'):
+        assert normalize_name(name) == '佐々木正治'
+
+
 def test_normalize_name_keeps_similar_but_distinct_people():
     for name in ('井上智', '井上銘', '津村和彦', '西村和彦', '中嶋徹', '山田玲', '山田穣'):
         assert normalize_name(name) == name
