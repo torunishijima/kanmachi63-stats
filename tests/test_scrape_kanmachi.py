@@ -63,6 +63,12 @@ def test_normalize_name_resolves_blog_typos():
     assert normalize_name('生島佳明"グリーンボトラーズ”') == '生島佳明'
 
 
+def test_normalize_name_merges_renamed_performer():
+    # 改名しながら出演している同一のドラマー
+    for name in ('岡田ケイタ', '岡田ヨシヒロ', '岡田佳大', '岡田佳太'):
+        assert normalize_name(name) == '岡田佳太'
+
+
 def test_normalize_name_keeps_similar_but_distinct_people():
     for name in ('井上智', '井上銘', '津村和彦', '西村和彦', '中嶋徹', '山田玲', '山田穣'):
         assert normalize_name(name) == name
