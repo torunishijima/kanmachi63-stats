@@ -54,6 +54,20 @@ def test_normalize_name_resolves_alias():
     assert normalize_name('大村') == '大村亘'
 
 
+def test_normalize_name_resolves_blog_typos():
+    assert normalize_name('小牧良太') == '小牧良平'
+    assert normalize_name('田中正信') == '田中信正'
+    assert normalize_name('t田中光栄') == '田中光栄'
+    # 全角の姓名区切りで姓が切れたもの
+    assert normalize_name('ジョー') == 'ジョー・ローゼンバーグ'
+    assert normalize_name('生島佳明"グリーンボトラーズ”') == '生島佳明'
+
+
+def test_normalize_name_keeps_similar_but_distinct_people():
+    for name in ('井上智', '井上銘', '津村和彦', '西村和彦', '中嶋徹', '山田玲', '山田穣'):
+        assert normalize_name(name) == name
+
+
 def test_normalize_name_returns_none_for_noise():
     assert normalize_name('￥3') is None
     assert normalize_name('.electronics') is None
